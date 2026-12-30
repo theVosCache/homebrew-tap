@@ -1,6 +1,6 @@
 cask "ai-bus-local" do
-  version "0.1.0"
-  sha256 "05b9ca60bb648635567aa6daf30d773116f7ec095424a21494d5562f1392ecdc"
+  version "0.2.0"
+  sha256 "eda47e583bfe54f47c64638dcdec0488aec6598644576e003ac0d3d1c0e03603"
 
   url "https://github.com/theVosCache/mcp-suite-ai-bus-mcp-local/releases/download/#{version}/AI-Bus-Local-#{version}-mac-arm64.zip"
   name "AI Bus Local"
