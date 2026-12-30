@@ -37,6 +37,6 @@ Commit and push changes from your own clone, then run `brew update` to pull them
 Check the tap with:
 
 ```sh
-brew style thevoscache/tap
+brew style Casks
 brew audit --strict --online --tap thevoscache/tap
 ```

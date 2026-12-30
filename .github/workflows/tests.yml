@@ -19,6 +19,7 @@ jobs:
           persist-credentials: false
 
       # Not a `container:` job: the local runners have a separate Docker, which cannot see the runner's own files
+      # Style only for the casks: for workflows, Homebrew's own lint settings refuse vars.CI_RUNNER
       - name: Check the tap with Homebrew
         run: |
           docker run --rm --pull=always -v "$GITHUB_WORKSPACE:/src:ro" ghcr.io/homebrew/brew:main bash -euc '
@@ -27,5 +28,8 @@ jobs:
             mkdir -p "$(dirname "$tap")"
             git clone --quiet /src "$tap"
             git -C "$tap" remote set-url origin https://github.com/theVosCache/homebrew-tap
-            brew test-bot --tap=thevoscache/tap --only-tap-syntax
+            brew trust thevoscache/tap
+            brew style "$tap/Casks"
+            brew readall --aliases --os=all --arch=all thevoscache/tap
+            brew audit --except=installed --tap=thevoscache/tap
           '
