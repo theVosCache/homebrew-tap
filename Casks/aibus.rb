@@ -7,6 +7,7 @@ cask "aibus" do
   desc "Local task bus between AI agents over MCP"
   homepage "https://github.com/theVosCache/ai-bus-mcp"
 
+  conflicts_with cask: "aibus@beta"
   depends_on formula: "php"
   container type: :naked
 

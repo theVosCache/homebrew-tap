@@ -24,6 +24,20 @@ In a `Brewfile`:
 cask "thevoscache/tap/<cask>", trusted: true
 ```
 
+## Beta versions
+
+For people who like to test, some tools also have a cask with the newest release, before it goes to everyone: `aibus@beta`,
+`ai-bus-local@beta` and `mcp-gateway@beta`.
+
+A tool can only be installed as one of the two, and both use the same data. To switch to the beta:
+
+```sh
+brew uninstall --cask aibus
+brew install --cask thevoscache/tap/aibus@beta
+```
+
+Use the two names the other way around to go back. If you used `service:install`, run `service:uninstall` before you switch.
+
 ## Layout
 
 - `Casks/`: CLI tools and desktop apps, one `<name>.rb` each. A CLI cask stops its running service before an upgrade or uninstall
@@ -40,3 +54,5 @@ Check the tap with:
 brew style Casks
 brew audit --strict --online --tap thevoscache/tap
 ```
+
+The online audit reports "differs from … retrieved by livecheck" for a normal cask while a newer release is still in beta. That is expected.

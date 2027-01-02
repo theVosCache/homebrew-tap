@@ -7,6 +7,7 @@ cask "mcp-gateway" do
   desc "Single local MCP entry for every client, with many upstream servers behind it"
   homepage "https://github.com/theVosCache/mcp-suite-gateway"
 
+  conflicts_with cask: "mcp-gateway@beta"
   depends_on formula: "php"
   container type: :naked
 

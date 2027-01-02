@@ -7,6 +7,7 @@ cask "ai-bus-local" do
   desc "Window on the aibus task bus that runs on your computer"
   homepage "https://github.com/theVosCache/mcp-suite-ai-bus-mcp-local"
 
+  conflicts_with cask: "ai-bus-local@beta"
   depends_on arch: :arm64
   depends_on macos: :ventura
 
