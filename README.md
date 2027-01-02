@@ -28,7 +28,7 @@ cask "thevoscache/tap/<cask>", trusted: true
 
 - `Casks/`: CLI tools and desktop apps, one `<name>.rb` each. A CLI cask stops its running service before an upgrade or uninstall
 - `Formula/`: empty, the tools are casks
-- `.github/workflows/`: tests, daily version bumps and bottle publishing
+- `.github/workflows/`: tests and bottle publishing
 
 ## Development
 
